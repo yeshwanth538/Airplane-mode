@@ -166,6 +166,12 @@ app_license = "mit"
 # 	],
 # }
 
+scheduler_events = {
+    "monthly": [
+        "airplane_mode.airplane_mode.utilis.send_rent_due_reminders"
+    ]
+}
+
 # Testing
 # -------
 

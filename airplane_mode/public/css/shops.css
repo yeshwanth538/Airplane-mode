@@ -1,0 +1,35 @@
+body {
+  font-family: "Inter", sans-serif;
+  margin: 2rem;
+  background: #f8f9fa;
+}
+
+.shop-card {
+  background: #fff;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.shop-card a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.shop-card a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-01 09:36:40.165379",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "crew_member",
+  "column_break_qmqn",
+  "name_of_crew_member",
+  "column_break_jkkt",
+  "role"
+ ],
+ "fields": [
+  {
+   "fieldname": "crew_member",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Crew Member",
+   "options": "Flight Crew Member"
+  },
+  {
+   "fieldname": "column_break_qmqn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "crew_member.crew_name",
+   "fieldname": "name_of_crew_member",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name of Crew Member",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_jkkt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "crew_member.role",
+   "fieldname": "role",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Role",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-01 09:46:56.188871",
+ "modified_by": "Administrator",
+ "module": "Airplane Mode",
+ "name": "Flight Crew Assignment",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
